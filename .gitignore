@@ -1,0 +1,11 @@
+# Raw Dumper-7 output (~316 MB). The build only uses Fracture-23.10/SDK.
+/SDK/
+
+# Build output
+x64/
+Debug/
+Release/
+
+# Visual Studio per-user files
+.vs/
+*.user
